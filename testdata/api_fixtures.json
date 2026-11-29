@@ -1,0 +1,984 @@
+{
+ "contracts_page": {
+  "status": 200,
+  "body": {
+   "data": [
+    {
+     "id": "C042379",
+     "leaid": "4812120",
+     "district": "BURKBURNETT ISD",
+     "state": "TX",
+     "meeting_date": "2026-11-19",
+     "meeting_id": null,
+     "agenda_item": "Consider approval of a purchase through a cooperative contract",
+     "suppliers": [
+      {
+       "id": "example-supplier-a",
+       "name": "Example Supplier A LLC"
+      }
+     ],
+     "vendor_as_written": "Example Supplier A LLC",
+     "multi_award": false,
+     "what": "Example goods or services",
+     "amount_usd": 59803.0,
+     "amount_text": "$59,803",
+     "start_date": null,
+     "end_date": null,
+     "days_to_end": null,
+     "term": null,
+     "renewal_options": null,
+     "has_renewal_options": false,
+     "cooperative_contract": "Example cooperative contract 123-45",
+     "categories": [
+      "transportation"
+     ],
+     "source_url": "https://www.example-district.org/board/agenda"
+    },
+    {
+     "id": "C042404",
+     "leaid": "4827030",
+     "district": "LEANDER ISD",
+     "state": "TX",
+     "meeting_date": "2026-11-19",
+     "meeting_id": null,
+     "agenda_item": "Consider approval of a purchase through a cooperative contract",
+     "suppliers": [],
+     "vendor_as_written": null,
+     "multi_award": false,
+     "what": "Example goods or services",
+     "amount_usd": 2000000.0,
+     "amount_text": "$2,000,000",
+     "start_date": null,
+     "end_date": null,
+     "days_to_end": null,
+     "term": null,
+     "renewal_options": null,
+     "has_renewal_options": false,
+     "cooperative_contract": null,
+     "categories": [
+      "transportation",
+      "construction",
+      "legal-financial"
+     ],
+     "source_url": "https://www.example-district.org/board/agenda"
+    }
+   ],
+   "meta": {
+    "page": 1,
+    "per_page": 2,
+    "total": 731,
+    "pages": 366,
+    "sort": "-meeting_date"
+   },
+   "links": {
+    "self": "https://www.schooldistrictrfp.com/api/v1/contracts?category=transportation&has_amount=true&per_page=2&page=1",
+    "next": "https://www.schooldistrictrfp.com/api/v1/contracts?category=transportation&has_amount=true&per_page=2&page=2",
+    "prev": null
+   }
+  }
+ },
+ "renewals_page": {
+  "status": 200,
+  "body": {
+   "data": [
+    {
+     "id": "C000519",
+     "leaid": "4823640",
+     "district": "HOUSTON ISD",
+     "state": "TX",
+     "meeting_date": "2024-12-10",
+     "meeting_id": "M0000761",
+     "agenda_item": "Consider approval of a purchase through a cooperative contract",
+     "suppliers": [
+      {
+       "id": "example-supplier-b",
+       "name": "Example Supplier B LLC"
+      },
+      {
+       "id": "example-supplier-c",
+       "name": "Example Supplier C LLC"
+      },
+      {
+       "id": "example-supplier-d",
+       "name": "Example Supplier D LLC"
+      },
+      {
+       "id": "example-supplier-e",
+       "name": "Example Supplier E LLC"
+      },
+      {
+       "id": "example-supplier-f",
+       "name": "Example Supplier F LLC"
+      },
+      {
+       "id": "example-supplier-g",
+       "name": "Example Supplier G LLC"
+      },
+      {
+       "id": "example-supplier-h",
+       "name": "Example Supplier H LLC"
+      },
+      {
+       "id": "example-supplier-i",
+       "name": "Example Supplier I LLC"
+      },
+      {
+       "id": "example-supplier-j",
+       "name": "Example Supplier J LLC"
+      },
+      {
+       "id": "example-supplier-k",
+       "name": "Example Supplier K LLC"
+      },
+      {
+       "id": "example-supplier-l",
+       "name": "Example Supplier L LLC"
+      }
+     ],
+     "vendor_as_written": "Example Supplier A LLC; Example Supplier B LLC; Example Supplier C LLC; Example Supplier D LLC; Example Supplier E LLC; Example Supplier F LLC; Example Supplier G LLC; Example Supplier H LLC; Example Supplier I LLC; Example Supplier J LLC; Example Supplier K LLC",
+     "multi_award": true,
+     "what": null,
+     "amount_usd": 80000000.0,
+     "amount_text": "$80,000,000",
+     "start_date": "2024-02-12",
+     "end_date": "2026-11-30",
+     "days_to_end": 1,
+     "term": "One year with two optional one-year renewals",
+     "renewal_options": "two optional one-year renewals",
+     "has_renewal_options": true,
+     "cooperative_contract": "Example cooperative contract 123-45",
+     "categories": [],
+     "source_url": "https://www.example-district.org/board/agenda"
+    },
+    {
+     "id": "C000520",
+     "leaid": "4823640",
+     "district": "HOUSTON ISD",
+     "state": "TX",
+     "meeting_date": "2024-12-10",
+     "meeting_id": "M0000761",
+     "agenda_item": "Consider approval of a purchase through a cooperative contract",
+     "suppliers": [
+      {
+       "id": "example-supplier-m",
+       "name": "Example Supplier M LLC"
+      }
+     ],
+     "vendor_as_written": "Example Supplier A LLC",
+     "multi_award": false,
+     "what": "Example goods or services",
+     "amount_usd": 1000000.0,
+     "amount_text": "$1,000,000",
+     "start_date": "2024-01-26",
+     "end_date": "2026-11-30",
+     "days_to_end": 1,
+     "term": "One year with two optional one-year renewals",
+     "renewal_options": "two optional one-year renewals",
+     "has_renewal_options": true,
+     "cooperative_contract": null,
+     "categories": [],
+     "source_url": "https://www.example-district.org/board/agenda"
+    }
+   ],
+   "meta": {
+    "page": 1,
+    "per_page": 2,
+    "total": 1774,
+    "pages": 887,
+    "sort": "end_date"
+   },
+   "links": {
+    "self": "https://www.schooldistrictrfp.com/api/v1/renewals?within_days=365&per_page=2&page=1",
+    "next": "https://www.schooldistrictrfp.com/api/v1/renewals?within_days=365&per_page=2&page=2",
+    "prev": null
+   }
+  }
+ },
+ "district": {
+  "status": 200,
+  "body": {
+   "data": {
+    "leaid": "4825170",
+    "name": "KATY ISD",
+    "state": "TX",
+    "city": "Katy",
+    "enrollment": 92667,
+    "total_expenditure_usd": 1482497000.0,
+    "capital_outlay_usd": 341441000.0,
+    "spending_year": "FY2023",
+    "website": "https://www.example-district.org/",
+    "agenda_platforms": [
+     "example-platform"
+    ],
+    "contracts": 223,
+    "certificates": 2379,
+    "suppliers": 1972,
+    "meetings": 44,
+    "agenda_items": 410,
+    "first_meeting": "2024-11-18",
+    "last_meeting": "2026-11-16",
+    "profile_page": "https://www.schooldistrictrfp.com/districts/katy-isd/",
+    "top_suppliers": [
+     {
+      "id": "example-supplier-o",
+      "name": "Example Supplier O LLC",
+      "contracts": 22,
+      "certificates": 3
+     },
+     {
+      "id": "example-supplier-p",
+      "name": "Example Supplier P LLC",
+      "contracts": 15,
+      "certificates": 0
+     },
+     {
+      "id": "example-supplier-q",
+      "name": "Example Supplier Q LLC",
+      "contracts": 0,
+      "certificates": 12
+     },
+     {
+      "id": "example-supplier-r",
+      "name": "Example Supplier R LLC",
+      "contracts": 8,
+      "certificates": 1
+     },
+     {
+      "id": "example-supplier-s",
+      "name": "Example Supplier S LLC",
+      "contracts": 8,
+      "certificates": 0
+     },
+     {
+      "id": "example-supplier-t",
+      "name": "Example Supplier T LLC",
+      "contracts": 5,
+      "certificates": 3
+     },
+     {
+      "id": "example-supplier-u",
+      "name": "Example Supplier U LLC",
+      "contracts": 6,
+      "certificates": 1
+     },
+     {
+      "id": "example-supplier-v",
+      "name": "Example Supplier V LLC",
+      "contracts": 7,
+      "certificates": 0
+     },
+     {
+      "id": "example-supplier-w",
+      "name": "Example Supplier W LLC",
+      "contracts": 0,
+      "certificates": 7
+     },
+     {
+      "id": "example-supplier-x",
+      "name": "Example Supplier X LLC",
+      "contracts": 0,
+      "certificates": 7
+     }
+    ],
+    "top_categories": [
+     {
+      "category": "construction",
+      "contracts": 76
+     },
+     {
+      "category": "insurance-benefits",
+      "contracts": 21
+     },
+     {
+      "category": "transportation",
+      "contracts": 18
+     },
+     {
+      "category": "maintenance-repair",
+      "contracts": 17
+     },
+     {
+      "category": "security-safety",
+      "contracts": 15
+     },
+     {
+      "category": "instructional-materials",
+      "contracts": 12
+     },
+     {
+      "category": "energy-utilities",
+      "contracts": 11
+     },
+     {
+      "category": "legal-financial",
+      "contracts": 10
+     }
+    ],
+    "upcoming_renewals": [
+     {
+      "id": "C011463",
+      "leaid": "4825170",
+      "district": "KATY ISD",
+      "state": "TX",
+      "meeting_date": "2025-06-23",
+      "meeting_id": "M0010694",
+      "agenda_item": "Consider approval of a purchase through a cooperative contract",
+      "suppliers": [
+       {
+        "id": "example-supplier-n",
+        "name": "Example Supplier N LLC"
+       }
+      ],
+      "vendor_as_written": "Example Supplier A LLC",
+      "multi_award": false,
+      "what": null,
+      "amount_usd": 12281318.0,
+      "amount_text": "$12,281,318",
+      "start_date": null,
+      "end_date": "2026-12-31",
+      "days_to_end": 32,
+      "term": "One year with two optional one-year renewals",
+      "renewal_options": "two optional one-year renewals",
+      "has_renewal_options": true,
+      "cooperative_contract": null,
+      "categories": [
+       "health-counseling"
+      ],
+      "source_url": "https://www.example-district.org/board/agenda"
+     }
+    ],
+    "recent_contracts": [
+     {
+      "id": "C041846",
+      "leaid": "4825170",
+      "district": "KATY ISD",
+      "state": "TX",
+      "meeting_date": "2026-11-16",
+      "meeting_id": "M0036124",
+      "agenda_item": "Consider approval of a purchase through a cooperative contract",
+      "suppliers": [
+       {
+        "id": "example-supplier-o",
+        "name": "Example Supplier O LLC"
+       }
+      ],
+      "vendor_as_written": "Example Supplier A LLC",
+      "multi_award": false,
+      "what": "Example goods or services",
+      "amount_usd": 4262859.0,
+      "amount_text": "$4,262,859",
+      "start_date": null,
+      "end_date": "2027-08-01",
+      "days_to_end": 245,
+      "term": null,
+      "renewal_options": null,
+      "has_renewal_options": false,
+      "cooperative_contract": null,
+      "categories": [
+       "construction"
+      ],
+      "source_url": "https://www.example-district.org/board/agenda"
+     }
+    ],
+    "recent_meetings": [
+     {
+      "id": "M0036124",
+      "leaid": "4825170",
+      "district": "KATY ISD",
+      "state": "TX",
+      "date": "2026-11-16",
+      "title": null,
+      "platform": "example-platform",
+      "agenda_items": 12,
+      "contract_items": 5,
+      "source_url": "https://www.example-district.org/board/agenda"
+     }
+    ],
+    "links": {
+     "contracts": "https://www.schooldistrictrfp.com/api/v1/contracts?district=4825170",
+     "renewals": "https://www.schooldistrictrfp.com/api/v1/renewals?district=4825170",
+     "certificates": "https://www.schooldistrictrfp.com/api/v1/certificates?district=4825170",
+     "meetings": "https://www.schooldistrictrfp.com/api/v1/meetings?district=4825170",
+     "agenda_items": "https://www.schooldistrictrfp.com/api/v1/agenda-items?district=4825170"
+    }
+   }
+  }
+ },
+ "districts_page": {
+  "status": 200,
+  "body": {
+   "data": [
+    {
+     "leaid": "4823640",
+     "name": "HOUSTON ISD",
+     "state": "TX",
+     "city": "Houston",
+     "enrollment": 189934,
+     "total_expenditure_usd": 3060193000.0,
+     "capital_outlay_usd": 163428000.0,
+     "spending_year": "FY2023",
+     "website": "https://www.example-district.org/",
+     "agenda_platforms": [
+      "example-platform"
+     ],
+     "contracts": 661,
+     "certificates": 5195,
+     "suppliers": 3052,
+     "meetings": 75,
+     "agenda_items": 423,
+     "first_meeting": "2024-11-05",
+     "last_meeting": "2026-11-12",
+     "profile_page": "https://www.schooldistrictrfp.com/districts/houston-isd/"
+    },
+    {
+     "leaid": "4816230",
+     "name": "DALLAS ISD",
+     "state": "TX",
+     "city": "Dallas",
+     "enrollment": 141169,
+     "total_expenditure_usd": 2941734000.0,
+     "capital_outlay_usd": 514051000.0,
+     "spending_year": "FY2023",
+     "website": "https://www.example-district.org/",
+     "agenda_platforms": [
+      "example-platform"
+     ],
+     "contracts": 563,
+     "certificates": 2905,
+     "suppliers": 2170,
+     "meetings": 54,
+     "agenda_items": 865,
+     "first_meeting": "2024-11-07",
+     "last_meeting": "2026-02-26",
+     "profile_page": "https://www.schooldistrictrfp.com/districts/dallas-isd/"
+    }
+   ],
+   "meta": {
+    "page": 1,
+    "per_page": 2,
+    "total": 1239,
+    "pages": 620,
+    "sort": "-enrollment"
+   },
+   "links": {
+    "self": "https://www.schooldistrictrfp.com/api/v1/districts?state=TX&per_page=2&page=1",
+    "next": "https://www.schooldistrictrfp.com/api/v1/districts?state=TX&per_page=2&page=2",
+    "prev": null
+   }
+  }
+ },
+ "certificates_page": {
+  "status": 200,
+  "body": {
+   "data": [
+    {
+     "id": "2026-1451071",
+     "leaid": "4825170",
+     "district": "KATY ISD",
+     "state": "TX",
+     "acknowledged": "2026-11-11",
+     "supplier": {
+      "id": "example-supplier-p",
+      "name": "Example Supplier P LLC"
+     },
+     "supplier_city": "Example City",
+     "supplier_state": "GA",
+     "contract_no": "RFP 25-001",
+     "goods_services": "Example goods or services",
+     "categories": [
+      "professional-development"
+     ],
+     "multi_award": true,
+     "suppliers_on_contract": 38,
+     "source": "Texas Ethics Commission, Form 1295 certificate 2026-1451071"
+    },
+    {
+     "id": "2026-1488122",
+     "leaid": "4825170",
+     "district": "KATY ISD",
+     "state": "TX",
+     "acknowledged": "2026-09-23",
+     "supplier": {
+      "id": "example-supplier-q",
+      "name": "Example Supplier Q LLC"
+     },
+     "supplier_city": "Example City",
+     "supplier_state": "TX",
+     "contract_no": "RFP 25-001",
+     "goods_services": "Example goods or services",
+     "categories": [
+      "software-licences",
+      "health-counseling"
+     ],
+     "multi_award": true,
+     "suppliers_on_contract": 35,
+     "source": "Texas Ethics Commission, Form 1295 certificate 2026-1488122"
+    }
+   ],
+   "meta": {
+    "page": 1,
+    "per_page": 2,
+    "total": 2379,
+    "pages": 1190,
+    "sort": "-acknowledged"
+   },
+   "links": {
+    "self": "https://www.schooldistrictrfp.com/api/v1/certificates?district=4825170&per_page=2&page=1",
+    "next": "https://www.schooldistrictrfp.com/api/v1/certificates?district=4825170&per_page=2&page=2",
+    "prev": null
+   }
+  }
+ },
+ "suppliers_page": {
+  "status": 200,
+  "body": {
+   "data": [
+    {
+     "id": "example-supplier-r",
+     "name": "Example Supplier R LLC",
+     "other_names": [],
+     "city": "Plano",
+     "state": "TX",
+     "contracts": 0,
+     "certificates": 262,
+     "districts": 117,
+     "single_award_contract_value_usd": null,
+     "first_seen": "2021-01-03",
+     "last_seen": "2026-11-12",
+     "top_categories": [
+      "legal-financial"
+     ]
+    },
+    {
+     "id": "example-supplier-s",
+     "name": "Example Supplier S LLC",
+     "other_names": [],
+     "city": "San Mateo",
+     "state": "CA",
+     "contracts": 54,
+     "certificates": 233,
+     "districts": 111,
+     "single_award_contract_value_usd": 3453440.25,
+     "first_seen": "2021-01-12",
+     "last_seen": "2026-10-08",
+     "top_categories": [
+      "software-licences",
+      "instructional-materials",
+      "furniture-equipment",
+      "professional-development",
+      "computers-devices"
+     ]
+    }
+   ],
+   "meta": {
+    "page": 1,
+    "per_page": 2,
+    "total": 35875,
+    "pages": 17938,
+    "sort": "-districts"
+   },
+   "links": {
+    "self": "https://www.schooldistrictrfp.com/api/v1/suppliers?per_page=2&page=1",
+    "next": "https://www.schooldistrictrfp.com/api/v1/suppliers?per_page=2&page=2",
+    "prev": null
+   }
+  }
+ },
+ "categories": {
+  "status": 200,
+  "body": {
+   "data": [
+    {
+     "id": "construction",
+     "name": "Construction and renovation",
+     "family": "Facilities",
+     "contracts": 6435,
+     "certificates": 6601
+    },
+    {
+     "id": "custodial",
+     "name": "Custodial services",
+     "family": "Facilities",
+     "contracts": 274,
+     "certificates": 2082
+    },
+    {
+     "id": "energy-utilities",
+     "name": "Energy and utilities",
+     "family": "Facilities",
+     "contracts": 484,
+     "certificates": 690
+    },
+    {
+     "id": "maintenance-repair",
+     "name": "Maintenance and repair",
+     "family": "Facilities",
+     "contracts": 2395,
+     "certificates": 9813
+    },
+    {
+     "id": "athletics-fine-arts",
+     "name": "Athletics, band and fine arts",
+     "family": "Goods",
+     "contracts": 1836,
+     "certificates": 16397
+    },
+    {
+     "id": "furniture-equipment",
+     "name": "Furniture and equipment",
+     "family": "Goods",
+     "contracts": 1712,
+     "certificates": 25010
+    },
+    {
+     "id": "instructional-materials",
+     "name": "Instructional materials",
+     "family": "Goods",
+     "contracts": 1400,
+     "certificates": 23529
+    },
+    {
+     "id": "security-safety",
+     "name": "Security and safety",
+     "family": "Safety",
+     "contracts": 1312,
+     "certificates": 2365
+    },
+    {
+     "id": "food-nutrition",
+     "name": "Food and nutrition",
+     "family": "Services",
+     "contracts": 1400,
+     "certificates": 7964
+    },
+    {
+     "id": "health-counseling",
+     "name": "Health and counseling",
+     "family": "Services",
+     "contracts": 1431,
+     "certificates": 6382
+    },
+    {
+     "id": "insurance-benefits",
+     "name": "Insurance and benefits",
+     "family": "Services",
+     "contracts": 1789,
+     "certificates": 834
+    },
+    {
+     "id": "legal-financial",
+     "name": "Legal, audit and financial",
+     "family": "Services",
+     "contracts": 4658,
+     "certificates": 2773
+    },
+    {
+     "id": "professional-development",
+     "name": "Professional development",
+     "family": "Services",
+     "contracts": 552,
+     "certificates": 9574
+    },
+    {
+     "id": "special-education",
+     "name": "Special education and therapy",
+     "family": "Services",
+     "contracts": 852,
+     "certificates": 6341
+    },
+    {
+     "id": "staffing-consulting",
+     "name": "Staffing and consulting",
+     "family": "Services",
+     "contracts": 1456,
+     "certificates": 9988
+    },
+    {
+     "id": "transportation",
+     "name": "Transportation and buses",
+     "family": "Services",
+     "contracts": 1941,
+     "certificates": 3837
+    },
+    {
+     "id": "tutoring",
+     "name": "Tutoring and intervention",
+     "family": "Services",
+     "contracts": 65,
+     "certificates": 843
+    },
+    {
+     "id": "computers-devices",
+     "name": "Computers and devices",
+     "family": "Technology",
+     "contracts": 939,
+     "certificates": 3134
+    },
+    {
+     "id": "cybersecurity",
+     "name": "Cybersecurity",
+     "family": "Technology",
+     "contracts": 223,
+     "certificates": 183
+    },
+    {
+     "id": "erate",
+     "name": "E-Rate",
+     "family": "Technology",
+     "contracts": 636,
+     "certificates": 651
+    },
+    {
+     "id": "networks-telecom",
+     "name": "Networks and telecom",
+     "family": "Technology",
+     "contracts": 688,
+     "certificates": 1085
+    },
+    {
+     "id": "software-licences",
+     "name": "Software and licences",
+     "family": "Technology",
+     "contracts": 1265,
+     "certificates": 10921
+    },
+    {
+     "id": "web-filtering",
+     "name": "Web filtering and online safety",
+     "family": "Technology",
+     "contracts": 31,
+     "certificates": 30
+    }
+   ],
+   "meta": {
+    "total": 23
+   }
+  }
+ },
+ "meetings_page": {
+  "status": 200,
+  "body": {
+   "data": [
+    {
+     "id": "M0036124",
+     "leaid": "4825170",
+     "district": "KATY ISD",
+     "state": "TX",
+     "date": "2026-11-16",
+     "title": null,
+     "platform": "example-platform",
+     "agenda_items": 12,
+     "contract_items": 5,
+     "source_url": "https://www.example-district.org/board/agenda"
+    },
+    {
+     "id": "M0035065",
+     "leaid": "4825170",
+     "district": "KATY ISD",
+     "state": "TX",
+     "date": "2026-10-26",
+     "title": null,
+     "platform": "example-platform",
+     "agenda_items": 9,
+     "contract_items": 8,
+     "source_url": "https://www.example-district.org/board/agenda"
+    }
+   ],
+   "meta": {
+    "page": 1,
+    "per_page": 2,
+    "total": 44,
+    "pages": 22,
+    "sort": "-date"
+   },
+   "links": {
+    "self": "https://www.schooldistrictrfp.com/api/v1/meetings?district=4825170&per_page=2&page=1",
+    "next": "https://www.schooldistrictrfp.com/api/v1/meetings?district=4825170&per_page=2&page=2",
+    "prev": null
+   }
+  }
+ },
+ "agenda_items_page": {
+  "status": 200,
+  "body": {
+   "data": [
+    {
+     "id": "A00852962",
+     "meeting_id": "M0036124",
+     "leaid": "4825170",
+     "district": "KATY ISD",
+     "state": "TX",
+     "date": "2026-11-16",
+     "position": 1,
+     "title": "Example agenda item",
+     "description": "Example description of the agenda item.",
+     "attachments": 4,
+     "source_url": "https://www.example-district.org/board/agenda"
+    },
+    {
+     "id": "A00852963",
+     "meeting_id": "M0036124",
+     "leaid": "4825170",
+     "district": "KATY ISD",
+     "state": "TX",
+     "date": "2026-11-16",
+     "position": 2,
+     "title": "Example agenda item",
+     "description": "Example description of the agenda item.",
+     "attachments": 1,
+     "source_url": "https://www.example-district.org/board/agenda"
+    }
+   ],
+   "meta": {
+    "page": 1,
+    "per_page": 2,
+    "total": 410,
+    "pages": 205,
+    "sort": "-date"
+   },
+   "links": {
+    "self": "https://www.schooldistrictrfp.com/api/v1/agenda-items?district=4825170&per_page=2&page=1",
+    "next": "https://www.schooldistrictrfp.com/api/v1/agenda-items?district=4825170&per_page=2&page=2",
+    "prev": null
+   }
+  }
+ },
+ "usage": {
+  "status": 200,
+  "body": {
+   "data": {
+    "key": {
+     "prefix": "sdr_live_AbCd",
+     "label": "Example key",
+     "plan": "test",
+     "created": "2026-11-29",
+     "expires": null
+    },
+    "limits": {
+     "requests_per_minute": 30,
+     "requests_per_day": 500,
+     "rows_per_day": 5000,
+     "max_per_page_json": 100,
+     "max_per_page_csv": 1000
+    },
+    "today": {
+     "day": "2026-11-29",
+     "requests": 204,
+     "rows": 2328,
+     "requests_remaining": 296,
+     "rows_remaining": 2672
+    },
+    "history": [
+     {
+      "day": "2026-11-29",
+      "requests": 204,
+      "rows": 2328
+     }
+    ],
+    "by_endpoint": [
+     {
+      "endpoint": "/categories",
+      "requests": 83
+     },
+     {
+      "endpoint": "/contracts",
+      "requests": 43
+     },
+     {
+      "endpoint": "/agenda-items",
+      "requests": 18
+     },
+     {
+      "endpoint": "/renewals",
+      "requests": 13
+     },
+     {
+      "endpoint": "/districts",
+      "requests": 12
+     },
+     {
+      "endpoint": "/suppliers",
+      "requests": 11
+     },
+     {
+      "endpoint": "/meetings",
+      "requests": 11
+     },
+     {
+      "endpoint": "/certificates",
+      "requests": 11
+     },
+     {
+      "endpoint": "/districts/{id}",
+      "requests": 8
+     },
+     {
+      "endpoint": "/suppliers/{id}",
+      "requests": 5
+     },
+     {
+      "endpoint": "/meetings/{id}",
+      "requests": 4
+     },
+     {
+      "endpoint": "/contracts/{id}",
+      "requests": 4
+     },
+     {
+      "endpoint": "/certificates/{id}",
+      "requests": 4
+     },
+     {
+      "endpoint": "/usage",
+      "requests": 3
+     },
+     {
+      "endpoint": "/suppliers/{id}/contracts",
+      "requests": 2
+     },
+     {
+      "endpoint": "/districts/{id}/contracts",
+      "requests": 2
+     }
+    ]
+   }
+  }
+ },
+ "error_400": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status": 400,
+    "code": "invalid_parameter",
+    "message": "end_from must be a date in the form YYYY-MM-DD.",
+    "param": "end_from",
+    "request_id": "b0dd64b74e59c39a",
+    "documentation": "https://www.schooldistrictrfp.com/api/#errors"
+   }
+  }
+ },
+ "error_404": {
+  "status": 404,
+  "body": {
+   "error": {
+    "status": 404,
+    "code": "not_found",
+    "message": "No contract with id C999999.",
+    "request_id": "9f7a0778106282e6",
+    "documentation": "https://www.schooldistrictrfp.com/api/#errors"
+   }
+  }
+ },
+ "categories_csv": {
+  "status": 200,
+  "body": "id,name,family,contracts,certificates\nconstruction,\"Construction and renovation\",Facilities,6435,6601\ncustodial,\"Custodial services\",Facilities,274,2082\nenergy-utilities,\"Energy and utilities\",Facilities,484,690\nmaintenance-repair,\"Maintenance and repair\",Facilities,2395,9813\nathletics-fine-arts,\"Athletics, band and fine arts\",Goods,1836,16397\nfurniture-equipment,\"Furniture and equipment\",Goods,1712,25010\ninstructional-materials,\"Instructional materials\",Goods,1400,23529\nsecurity-safety,\"Security and safety\",Safety,1312,2365\nfood-nutrition,\"Food and nutrition\",Services,1400,7964\nhealth-counseling,\"Health and counseling\",Services,1431,6382\ninsurance-benefits,\"Insurance and benefits\",Services,1789,834\nlegal-financial,\"Legal, audit and financial\",Services,4658,2773\nprofessional-development,\"Professional development\",Services,552,9574\nspecial-education,\"Special education and therapy\",Services,852,6341\nstaffing-consulting,\"Staffing and consulting\",Services,1456,9988\ntransportation,\"Transportation and buses\",Services,1941,3837\ntutoring,\"Tutoring and intervention\",Services,65,843\ncomputers-devices,\"Computers and devices\",Technology,939,3134\ncybersecurity,Cybersecurity,Technology,223,183\nerate,E-Rate,Technology,636,651\nnetworks-telecom,\"Networks and telecom\",Technology,688,1085\nsoftware-licences,\"Software and licences\",Technology,1265,10921\nweb-filtering,\"Web filtering and online safety\",Technology,31,30\n"
+ },
+ "contracts_csv": {
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/csv; charset=utf-8",
+   "X-Total-Count": "731",
+   "Link": "<https://www.schooldistrictrfp.com/api/v1/contracts?category=transportation&has_amount=true&per_page=2&format=csv&page=2>; rel=\"next\""
+  }
+ }
+}
